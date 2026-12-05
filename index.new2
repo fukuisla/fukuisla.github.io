@@ -1,0 +1,16 @@
+HTML
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta http-equiv="refresh" content="0;url=https://fukui-sla.vercel.app/" />
+<title>リダイレクト中...</title>
+<script>
+window.location.replace("https://fukui=sla.vercel.app/");
+</script>
+</head>
+<body>
+<p>ページを移動しています。<a href="https://fukui=sla.vercel.app/">こちら</a>をクリックしてくださ
+い。</p>
+</body>
+</html>
